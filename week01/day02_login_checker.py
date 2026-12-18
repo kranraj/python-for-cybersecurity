@@ -12,7 +12,7 @@ if failed_attempts >= 10:
      account_locked = True
      print("Critical warning")
 
-elif failed_attempts > 5:
+elif failed_attempts >= 5:
      account_locked = True
      print ("Warning: account should be locked!")  
      
