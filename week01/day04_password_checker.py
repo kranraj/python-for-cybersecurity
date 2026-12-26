@@ -51,7 +51,7 @@ if score <=2:
     print(" Weak password")
 
 elif score <=4:
-    print("Mordernate password")
+    print("Moderate password")
 
 
 
