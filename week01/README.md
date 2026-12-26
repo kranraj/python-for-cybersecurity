@@ -124,3 +124,52 @@ python day03_failed_login_analyzer.py
 ```
 
 **Status:** Completed
+
+
+# Day 4 - Python Strings, Numbers and User Input
+
+## Topics Covered
+- Python strings
+- String methods
+- Python data types
+- Integers and floats
+- User input using input()
+- Type conversion
+- String concatenation
+- Python f-strings
+- Basic string analysis
+
+## Cybersecurity Project
+### Password Strength Checker
+
+Created a beginner-friendly Python program that analyzes a test password using:
+
+- Password length
+- Uppercase letters
+- Lowercase letters
+- Numbers
+- Special characters
+
+The program calculates a basic password strength score.
+
+## Practical Exercises
+1. Username Analyzer
+2. Port Number Analyzer
+3. Login Information Reporter
+4. Password Checker Improvement
+
+## Skills Learned
+- Working with strings
+- Handling user input
+- Converting data types
+- Using string methods
+- Applying basic conditions
+- Building a simple cybersecurity utility
+
+## Tools Used
+- Python 3
+- Visual Studio Code
+- Windows 11
+
+## Learning Status
+Day 4: Completed (after finishing exercises and quiz)
