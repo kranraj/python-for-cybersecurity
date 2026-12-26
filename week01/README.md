@@ -73,3 +73,54 @@ python day02_login_checker.py
 Learned how Python conditional statements can be used to make security decisions, such as detecting repeated failed login attempts and identifying accounts that should be locked.
 
 **Progress:** Day 2 of 24 completed.
+
+## Day 3 – Python Lists and Loops
+
+**File:** `day03_failed_login_analyzer.py`
+
+### Topics Learned
+- Python lists
+- `for` loops
+- `if` conditions inside loops
+- Counter variables
+- `+= 1` operator
+
+### Project: Failed Login Analyzer
+
+Created a Python program that analyzes multiple failed login attempts and identifies suspicious activity.
+
+### Project Features
+- Stores multiple login attempt values in a list.
+- Uses a `for` loop to check every value.
+- Identifies suspicious activity when failed attempts are 5 or more.
+- Uses `suspicious_count += 1` to count suspicious events.
+- Displays the total number of suspicious events.
+
+### Sample Output
+```text
+===== FAILED LOGIN ANALYZER =====
+Failed attempts: 2
+Failed attempts: 5
+Warning: Suspicious login activity!
+Failed attempts: 1
+Failed attempts: 7
+Warning: Suspicious login activity!
+Failed attempts: 3
+Failed attempts: 8
+Warning: Suspicious login activity!
+Failed attempts: 2
+Failed attempts: 6
+Warning: Suspicious login activity!
+----------------------------
+Total suspicious events: 4
+```
+
+### Learning Outcome
+Learned how to use Python lists, loops, conditions, and counters to analyze multiple security events.
+
+### How to Run
+```bash
+python day03_failed_login_analyzer.py
+```
+
+**Status:** Completed
